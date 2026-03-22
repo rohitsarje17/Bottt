@@ -1,0 +1,22 @@
+# Python cache/build
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+.pytest_cache/
+
+# Virtual environments
+.venv/
+venv/
+
+# Local configuration and secrets
+.env
+
+# Bot runtime state/data
+.data/
+
+# OS/editor files
+.DS_Store
+.vscode/
+.idea/
